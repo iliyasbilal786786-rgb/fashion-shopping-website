@@ -1,0 +1,38 @@
+:root {
+  /* Palette */
+  --bg-paper: #f7f4ee;
+  --bg-paper-elevated: #fcfaf6;
+  --bg-paper-muted: #ece6da;
+  --ink: #111110;
+  --ink-secondary: #4e4b45;
+  --ink-muted: #726e66;
+  --cobalt: #0047ff;
+  --cobalt-hover: #0035c7;
+  --cobalt-soft: rgba(0, 71, 255, 0.08);
+  --rule: #d5cfc2;
+  --rule-strong: #111110;
+  --white: #ffffff;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.72rem;
+  --text-sm: 0.85rem;
+  --text-base: 1rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.45rem;
+  --text-2xl: clamp(1.85rem, 2.8vw, 2.5rem);
+  --text-3xl: clamp(2.5rem, 4.2vw, 3.85rem);
+  --text-hero: clamp(3.15rem, 6.4vw, 5.75rem);
+
+  /* Layout & Spacing */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 4vw, 3.25rem);
+  --section-space: clamp(4.5rem, 8vw, 7.5rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
